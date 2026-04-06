@@ -406,7 +406,7 @@ body::before{
 ══════════════════════════════ -->
 <div id="host-lobby" class="screen">
   <h2 class="title" style="margin-bottom:6px">Sala de espera</h2>
-  <p class="sub" style="margin-bottom:20px">Los jugadores escanean el QR o ingresan el codigo</p>
+  <p class="sub" style="margin-bottom:20px">Los jugadores escanean el QR o ingresan el código</p>
   <div class="lobby-grid">
     <div class="code-panel">
       <div class="room-code" id="displayCode">----</div>
@@ -419,9 +419,9 @@ body::before{
         <span style="color:#c9b8ff;font-size:.85rem">Esperando jugadores...</span>
       </div>
       <div class="sep"></div>
-      <p class="lobby-status" id="lobbyStatus">Necesitas al menos 1 jugador para empezar</p>
+      <p class="lobby-status" id="lobbyStatus">Necesitás al menos 1 jugador para empezar</p>
       <button class="btn btn-gold" id="btnStartGame" onclick="hostStartGame()" disabled style="opacity:.5;width:100%">
-        Iniciar juego 🚀
+        ¡Iniciar juego! 🚀
       </button>
     </div>
   </div>
@@ -461,10 +461,10 @@ body::before{
 <div id="host-results" class="screen">
   <span style="font-size:80px;display:block;animation:bobble 2s infinite">🏆</span>
   <h2 class="title" style="margin:8px 0">Resultados Finales</h2>
-  <p class="sub" style="margin-bottom:20px">Que los chicos vean sus puntajes!</p>
+  <p class="sub" style="margin-bottom:20px">¡Que los chicos vean sus puntajes!</p>
   <div class="podium" id="podium"></div>
   <div class="full-table" id="fullTable"></div>
-  <button class="btn btn-gold" onclick="location.reload()" style="margin-top:16px">Jugar de nuevo 🔄</button>
+  <button class="btn btn-gold" onclick="location.reload()" style="margin-top:16px">¡Jugar de nuevo! 🔄</button>
 </div>
 
 <!-- ══════════════════════════════
@@ -473,9 +473,9 @@ body::before{
 <div id="join-screen" class="screen">
   <span class="join-logo">✝️</span>
   <h2 class="title" style="margin:12px 0 6px">Quiz Catequesis</h2>
-  <p class="sub" style="margin-bottom:24px">Ingresa el codigo de sala</p>
+  <p class="sub" style="margin-bottom:24px">Ingresá el código de sala</p>
   <div style="max-width:320px;margin:0 auto">
-    <input class="join-input code-input" id="codeInput" maxlength="6" placeholder="CODIGO" autocomplete="off" autocapitalize="characters"/>
+    <input class="join-input code-input" id="codeInput" maxlength="6" placeholder="CÓDIGO" autocomplete="off" autocapitalize="characters"/>
     <input class="join-input" id="nameInput" maxlength="14" placeholder="Tu nombre o apodo" autocomplete="off"/>
     <button class="btn btn-gold" style="width:100%;margin-top:4px" onclick="playerJoin()">Unirme 🎮</button>
     <p class="error-msg" id="joinError"></p>
@@ -525,7 +525,7 @@ body::before{
 ══════════════════════════════ -->
 <div id="player-wait-next" class="screen">
   <span style="font-size:70px;display:block;animation:spin 3s linear infinite">⏳</span>
-  <p class="sub" style="margin-top:16px">Esperando la proxima pregunta...</p>
+  <p class="sub" style="margin-top:16px">Esperando la próxima pregunta...</p>
   <div style="margin-top:20px;font-family:'Fredoka One',cursive;font-size:1.4rem;color:var(--gold)" id="pwn-score"></div>
 </div>
 
@@ -534,12 +534,12 @@ body::before{
 ══════════════════════════════ -->
 <div id="player-results" class="screen">
   <span style="font-size:80px;display:block;animation:bobble 2s infinite" id="prEmoji">🏆</span>
-  <h2 class="title" style="margin:10px 0 4px">Fin del juego!</h2>
+  <h2 class="title" style="margin:10px 0 4px">¡Fin del juego!</h2>
   <div class="my-score-big" id="prScore">0</div>
   <p style="font-size:.9rem;color:#c9b8ff">puntos totales</p>
-  <p style="font-size:1.1rem;margin:10px 0 20px;color:#e0d0ff" id="prMsg">Bien jugado!</p>
+  <p style="font-size:1.1rem;margin:10px 0 20px;color:#e0d0ff" id="prMsg">¡Bien jugado!</p>
   <div class="full-table" id="prTable"></div>
-  <button class="btn btn-ghost btn-sm" onclick="location.reload()" style="margin-top:16px">Jugar de nuevo</button>
+  <button class="btn btn-ghost btn-sm" onclick="location.reload()" style="margin-top:16px">¡Jugar de nuevo!</button>
 </div>
 
 </div><!-- /wrap -->
@@ -589,28 +589,28 @@ const SVGs={
    QUESTIONS
 ═══════════════════════════════════════ */
 const QUESTIONS=[
-  {sec:0,svg:'palma',    text:'¿Como se llama el domingo en que Jesus entro a Jerusalen montado en un burrito?',opts:['Domingo de Ramos','Domingo de Pascua','Domingo de Adviento','Domingo de Pentecostes'],ok:0},
-  {sec:0,svg:'cena',     text:'¿Que celebro Jesus con sus apostoles en la Ultima Cena?',opts:['Un cumpleanos','La Pascua judia','La Navidad','El bautismo de Juan'],ok:1},
-  {sec:0,svg:'judas',    text:'¿Quien traiciono a Jesus por 30 monedas de plata?',opts:['Pedro','Juan','Judas Iscariote','Tomas'],ok:2},
-  {sec:0,svg:'getsemani',text:'¿En que jardin oro Jesus antes de ser arrestado?',opts:['Jardin del Eden','Jardin de Getsemani','Jardin de Nazaret','Jardin del Templo'],ok:1},
-  {sec:0,svg:'cruz',     text:'¿Como se llama el viernes en que Jesus murio en la Cruz?',opts:['Viernes Santo','Viernes de Ramos','Viernes de Luz','Viernes Glorioso'],ok:0},
-  {sec:0,svg:'lavatorio',text:'¿Que hizo Jesus en la Ultima Cena ademas de compartir el pan y el vino?',opts:['Los curo a todos','Instituyo la Eucaristia y lavo los pies','Multiplico los panes','Camino sobre el agua'],ok:1},
-  {sec:0,svg:'sepulcro', text:'¿Que encontraron las mujeres cuando fueron al sepulcro el domingo?',opts:['A Jesus durmiendo','La piedra movida y el sepulcro vacio','A los soldados guardando','Flores y velas'],ok:1},
-  {sec:0,svg:'pascua',   text:'¿Como se llama el dia en que Jesus resucito?',opts:['Domingo de Ramos','Jueves Santo','Domingo de Pascua','Sabado de Gloria'],ok:2},
-  {sec:0,svg:'colores',  text:'¿Que colores usan los sacerdotes en Semana Santa para recordar la Pasion?',opts:['Blanco y dorado','Verde y azul','Rojo y morado','Naranja y amarillo'],ok:2},
-  {sec:0,svg:'ramos',    text:'¿Que hojas agitaba la gente cuando Jesus entro a Jerusalen?',opts:['Hojas de olivo','Ramos de palma','Ramas de pino','Flores de girasol'],ok:1},
-  {sec:1,svg:'calendario',text:'¿Cuantos tiempos tiene el ano liturgico de la Iglesia?',opts:['3 tiempos','4 tiempos','5 tiempos','6 tiempos'],ok:3},
-  {sec:1,svg:'adviento', text:'¿Como se llama el tiempo de espera y preparacion antes de Navidad?',opts:['Cuaresma','Pentecostes','Adviento','Epifania'],ok:2},
-  {sec:1,svg:'morado',   text:'¿De que color son las vestiduras en Adviento y Cuaresma?',opts:['Rojo','Azul','Blanco','Morado'],ok:3},
-  {sec:1,svg:'navidad',  text:'¿Que gran fiesta celebra la Iglesia el 25 de diciembre?',opts:['Pascua de Resurreccion','Pentecostes','La Navidad','La Ascension'],ok:2},
-  {sec:1,svg:'pentecoste',text:'¿Como se llama el tiempo en que el Espiritu Santo descendio sobre los apostoles?',opts:['Adviento','Cuaresma','Pentecostes','Navidad'],ok:2},
-  {sec:1,svg:'cuaresma', text:'¿Cuantos dias dura la Cuaresma, tiempo de oracion y ayuno?',opts:['20 dias','30 dias','40 dias','50 dias'],ok:2},
-  {sec:1,svg:'verde',    text:'¿De que color son las vestiduras en el Tiempo Ordinario?',opts:['Rojo','Verde','Blanco','Azul'],ok:1},
-  {sec:1,svg:'reyes',    text:'¿Como se llama la fiesta en que los Reyes Magos visitaron al nino Jesus?',opts:['Epifania o Reyes','Pentecostes','Adviento','Corpus Christi'],ok:0},
-  {sec:1,svg:'ascension',text:'¿Que celebramos en la Ascension del Senor?',opts:['Que Jesus nacio','Que Jesus subio al Cielo','Que Jesus resucito','Que llego el Espiritu Santo'],ok:1},
-  {sec:1,svg:'ordinario',text:'¿Cual es el tiempo mas largo del ano liturgico?',opts:['Adviento','Cuaresma','Tiempo Pascual','Tiempo Ordinario'],ok:3},
+  {sec:0,svg:'palma',    text:'¿Cómo se llama el domingo en que Jesús entró a Jerusalén montado en un burrito?',opts:['Domingo de Ramos','Domingo de Pascua','Domingo de Adviento','Domingo de Pentecostés'],ok:0},
+  {sec:0,svg:'cena',     text:'¿Qué celebró Jesús con sus apóstoles en la Última Cena?',opts:['Un cumpleaños','La Pascua judía','La Navidad','El bautismo de Juan'],ok:1},
+  {sec:0,svg:'judas',    text:'¿Quién traicionó a Jesús por 30 monedas de plata?',opts:['Pedro','Juan','Judas Iscariote','Tomás'],ok:2},
+  {sec:0,svg:'getsemani',text:'¿En qué jardín oró Jesús antes de ser arrestado?',opts:['Jardín del Edén','Jardín de Getsemaní','Jardín de Nazaret','Jardín del Templo'],ok:1},
+  {sec:0,svg:'cruz',     text:'¿Cómo se llama el viernes en que Jesús murió en la Cruz?',opts:['Viernes Santo','Viernes de Ramos','Viernes de Luz','Viernes Glorioso'],ok:0},
+  {sec:0,svg:'lavatorio',text:'¿Qué hizo Jesús en la Última Cena además de compartir el pan y el vino?',opts:['Los curó a todos','Instituyó la Eucaristía y lavó los pies','Multiplicó los panes','Caminó sobre el agua'],ok:1},
+  {sec:0,svg:'sepulcro', text:'¿Qué encontraron las mujeres cuando fueron al sepulcro el domingo?',opts:['A Jesús durmiendo','La piedra movida y el sepulcro vacío','A los soldados guardando','Flores y velas'],ok:1},
+  {sec:0,svg:'pascua',   text:'¿Cómo se llama el día en que Jesús resucitó?',opts:['Domingo de Ramos','Jueves Santo','Domingo de Pascua','Sábado de Gloria'],ok:2},
+  {sec:0,svg:'colores',  text:'¿Qué colores usan los sacerdotes en Semana Santa para recordar la Pasión?',opts:['Blanco y dorado','Verde y azul','Rojo y morado','Naranja y amarillo'],ok:2},
+  {sec:0,svg:'ramos',    text:'¿Qué hojas agitaba la gente cuando Jesús entró a Jerusalén?',opts:['Hojas de olivo','Ramos de palma','Ramas de pino','Flores de girasol'],ok:1},
+  {sec:1,svg:'calendario',text:'¿Cuántos tiempos tiene el año litúrgico de la Iglesia?',opts:['3 tiempos','4 tiempos','5 tiempos','6 tiempos'],ok:3},
+  {sec:1,svg:'adviento', text:'¿Cómo se llama el tiempo de espera y preparación antes de Navidad?',opts:['Cuaresma','Pentecostés','Adviento','Epifanía'],ok:2},
+  {sec:1,svg:'morado',   text:'¿De qué color son las vestiduras en Adviento y Cuaresma?',opts:['Rojo','Azul','Blanco','Morado'],ok:3},
+  {sec:1,svg:'navidad',  text:'¿Qué gran fiesta celebra la Iglesia el 25 de diciembre?',opts:['Pascua de Resurrección','Pentecostés','La Navidad','La Ascensión'],ok:2},
+  {sec:1,svg:'pentecoste',text:'¿Cómo se llama el tiempo en que el Espíritu Santo descendió sobre los apóstoles?',opts:['Adviento','Cuaresma','Pentecostés','Navidad'],ok:2},
+  {sec:1,svg:'cuaresma', text:'¿Cuántos días dura la Cuaresma, tiempo de oración y ayuno?',opts:['20 días','30 días','40 días','50 días'],ok:2},
+  {sec:1,svg:'verde',    text:'¿De qué color son las vestiduras en el Tiempo Ordinario?',opts:['Rojo','Verde','Blanco','Azul'],ok:1},
+  {sec:1,svg:'reyes',    text:'¿Cómo se llama la fiesta en que los Reyes Magos visitaron al niño Jesús?',opts:['Epifanía o Reyes','Pentecostés','Adviento','Corpus Christi'],ok:0},
+  {sec:1,svg:'ascension',text:'¿Qué celebramos en la Ascensión del Señor?',opts:['Que Jesús nació','Que Jesús subió al Cielo','Que Jesús resucitó','Que llegó el Espíritu Santo'],ok:1},
+  {sec:1,svg:'ordinario',text:'¿Cuál es el tiempo más largo del año litúrgico?',opts:['Adviento','Cuaresma','Tiempo Pascual','Tiempo Ordinario'],ok:3},
 ];
-const SECS=['Semana Santa','Ano Liturgico'];
+const SECS=['Semana Santa','Año Litúrgico'];
 const LABS=['A','B','C','D'];
 const OPT_CLS=['opt-A','opt-B','opt-C','opt-D'];
 const PQ_CLS=['pq-A','pq-B','pq-C','pq-D'];
@@ -691,7 +691,7 @@ function hostHandleData(conn,data){
   if(data.type==='join'){
     // check duplicate name
     if(players.find(p=>p.name===data.name)){
-      conn.send({type:'join_error',msg:'Ese nombre ya esta en uso'});
+      conn.send({type:'join_error',msg:'Ese nombre ya está en uso'});
       return;
     }
     const idx=players.length;
@@ -748,8 +748,8 @@ function hostUpdateLobby(){
   btn.disabled=!canStart;
   btn.style.opacity=canStart?'1':'0.5';
   document.getElementById('lobbyStatus').textContent=canStart
-    ?`${players.length} jugador${players.length>1?'es':''} listo${players.length>1?'s':''}. Podes empezar!`
-    :'Necesitas al menos 1 jugador para empezar';
+    ?`${players.length} jugador${players.length>1?'es':''} listo${players.length>1?'s':''}. ¡Podés empezar!`
+    :'Necesitás al menos 1 jugador para empezar';
 }
 
 function hostStartGame(){
@@ -929,7 +929,7 @@ async function playerJoin(){
   const code=document.getElementById('codeInput').value.trim().toUpperCase();
   const name=document.getElementById('nameInput').value.trim();
   const err=document.getElementById('joinError');
-  if(!code){ err.textContent='Ingresa el codigo de sala'; return; }
+  if(!code){ err.textContent='Ingresá el código de sala'; return; }
   if(!name){ err.textContent='Ingresa tu nombre'; return; }
   if(name.length<2){ err.textContent='El nombre es muy corto'; return; }
   err.textContent='';
@@ -960,7 +960,7 @@ async function playerJoin(){
   hostConn.on('error',e=>{
     if(!connected){
       show('join-screen');
-      document.getElementById('joinError').textContent='No se encontro la sala. Verificá el codigo.';
+      document.getElementById('joinError').textContent='No se encontro la sala. Verificá el código.';
     }
   });
 
@@ -974,7 +974,7 @@ async function playerJoin(){
   setTimeout(()=>{
     if(!connected){
       show('join-screen');
-      document.getElementById('joinError').textContent='No se pudo conectar. Verificá el codigo.';
+      document.getElementById('joinError').textContent='No se pudo conectar. Verificá el código.';
     }
   },10000);
 }
@@ -987,7 +987,7 @@ function playerHandleData(data){
   }
   if(data.type==='join_ok'){
     myColor=data.color; myAvatar=data.avatar;
-    document.getElementById('pwTitle').textContent=myAvatar+' Conectado!';
+    document.getElementById('pwTitle').textContent=myAvatar+' ¡Conectado!';
     document.getElementById('pwCode').textContent=document.getElementById('codeInput').value.toUpperCase();
     document.getElementById('pwName').textContent=myName;
     document.getElementById('pwName').style.color=myColor;
@@ -1083,7 +1083,7 @@ function playerShowFeedback(data){
   const fb=document.getElementById('pqFeedback');
   fb.className='pq-feedback '+(correct?'ok':'ko');
   fb.textContent=correct
-    ? ['Genial! +'+data.pts+' pts','Correcto!','Excelente!'][Math.floor(Math.random()*3)]
+    ? ['¡Genial! +'+data.pts+' pts','¡Correcto!','¡Excelente!'][Math.floor(Math.random()*3)]
     : 'Incorrecto. La correcta era: '+QUESTIONS[pqCurrentData.idx].opts[data.correct_idx];
   fb.style.display='block';
   if(correct) spawnFW();
@@ -1095,11 +1095,11 @@ function playerShowResults(allPlayers){
   const rank=sorted.findIndex(p=>p.name===myName)+1;
 
   document.getElementById('prScore').textContent=me.score;
-  let emoji='😊', msg='Bien jugado!';
-  if(rank===1){emoji='🏆';msg='Sos el campeon! Felicitaciones!';}
-  else if(rank===2){emoji='🥈';msg='Segundo lugar! Muy bien!';}
-  else if(rank===3){emoji='🥉';msg='Tercer puesto! Excelente!';}
-  else if(me.score>=14){emoji='🌟';msg='Muy buen puntaje!';}
+  let emoji='😊', msg='¡Bien jugado!';
+  if(rank===1){emoji='🏆';msg='¡Sos el campeón! ¡Felicitaciones!';}
+  else if(rank===2){emoji='🥈';msg='¡Segundo lugar! ¡Muy bien!';}
+  else if(rank===3){emoji='🥉';msg='¡Tercer puesto! ¡Excelente!';}
+  else if(me.score>=14){emoji='🌟';msg='¡Muy buen puntaje!';}
   document.getElementById('prEmoji').textContent=emoji;
   document.getElementById('prMsg').textContent=msg;
 
