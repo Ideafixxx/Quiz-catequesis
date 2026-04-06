@@ -663,10 +663,10 @@ async function initHost(){
   }
 
   // Build join URL
-  const url=window.location.href.split('?')[0];
-  const joinUrl=url+'?join='+code;
+  const BASE_URL='https://ideafixxx.github.io/Quiz-catequesis/quiz-multijugador.html';
+  const joinUrl=BASE_URL+'?join='+code;
   document.getElementById('displayCode').textContent=code;
-  document.getElementById('joinUrl').textContent=window.location.hostname+'/...?join='+code;
+  document.getElementById('joinUrl').textContent='ideafixxx.github.io/Quiz-catequesis/quiz-multijugador.html?join='+code;
 
   // QR
   try{
